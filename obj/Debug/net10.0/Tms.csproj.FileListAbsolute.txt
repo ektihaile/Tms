@@ -1,0 +1,14 @@
+C:\Users\hp\Tms\bin\Debug\net10.0\Tms.exe
+C:\Users\hp\Tms\bin\Debug\net10.0\Tms.deps.json
+C:\Users\hp\Tms\bin\Debug\net10.0\Tms.runtimeconfig.json
+C:\Users\hp\Tms\bin\Debug\net10.0\Tms.dll
+C:\Users\hp\Tms\bin\Debug\net10.0\Tms.pdb
+C:\Users\hp\Tms\obj\Debug\net10.0\Tms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Tms\obj\Debug\net10.0\Tms.AssemblyInfoInputs.cache
+C:\Users\hp\Tms\obj\Debug\net10.0\Tms.AssemblyInfo.cs
+C:\Users\hp\Tms\obj\Debug\net10.0\Tms.csproj.CoreCompileInputs.cache
+C:\Users\hp\Tms\obj\Debug\net10.0\Tms.dll
+C:\Users\hp\Tms\obj\Debug\net10.0\refint\Tms.dll
+C:\Users\hp\Tms\obj\Debug\net10.0\Tms.pdb
+C:\Users\hp\Tms\obj\Debug\net10.0\Tms.genruntimeconfig.cache
+C:\Users\hp\Tms\obj\Debug\net10.0\ref\Tms.dll
