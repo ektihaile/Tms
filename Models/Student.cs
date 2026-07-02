@@ -1,3 +1,4 @@
+
 public class Student
 {
     private readonly List<GradeRecord> _grades = new();
@@ -24,3 +25,5 @@ public class Student
         _grades.Add(grade);
     }
 }
+
+public record EnrollmentRecord(string StudentId, string CourseCode, DateTime EnrolledAt);

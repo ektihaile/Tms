@@ -1,3 +1,4 @@
+
 public readonly record struct GradeRecord
 {
     public string CourseCode { get; }
